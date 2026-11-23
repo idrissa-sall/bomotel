@@ -1,0 +1,22 @@
+{% set hotel = {
+    '@context': 'https://schema.org',
+    '@type': 'Hotel',
+    '@id': url('app_home') ~ '#hotel',
+    name: 'Hôtel Bomotel',
+    url: url('app_home'),
+    image: absolute_url(asset('images/home-1.jpeg')),
+    telephone: '+33470057622',
+    address: {
+        '@type': 'PostalAddress',
+        streetAddress: '2 route de Moulins',
+        postalCode: '03100',
+        addressLocality: 'Montluçon',
+        addressCountry: 'FR'
+    },
+    sameAs: [
+        'https://www.facebook.com/profile.php?id=61591984315013',
+        'https://www.instagram.com/hotelbomotel/'
+    ]
+} %}
+{# Encode les caractères HTML avant d'insérer le JSON dans un élément script. #}
+<script type="application/ld+json">{{ hotel|json_encode(15)|raw }}</script>

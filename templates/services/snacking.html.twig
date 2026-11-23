@@ -1,0 +1,85 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Snacking, petit-déjeuner et dîner à Montluçon | Bomotel{% endblock %}
+{% block metatags %}
+    <meta name="description" content="{% block description %}Découvrez le snack du Bomotel à Montluçon, son buffet sucré-salé et son dîner sur réservation. Profitez aussi du forfait dîner, nuit et petit-déjeuner.{% endblock %}">
+{% endblock %}
+
+{% block body %}
+    <header class="border-t-2 border-default bg-main text-bg">
+        <div class="mx-auto w-full max-w-7xl space-y-3 px-4 py-8 sm:px-6 md:py-12 lg:px-8">
+            <p class="text-sm font-semibold tracking-widest">LES INSTANTS GOURMANDS</p>
+            <h1 class="text-3xl font-bold md:text-5xl">Une pause gourmande</h1>
+            <p class="max-w-2xl text-base md:text-lg">Du petit-déjeuner au dîner, le plaisir de prendre le temps.</p>
+        </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <section class="grid items-center gap-6 border-b-2 border-main py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="snack-title">
+            <img src="{{ asset('images/sna-1.jpeg') }}" alt="Espace de restauration de l’Hôtel Bomotel" width="1536" height="2048" decoding="async" fetchpriority="high" class="aspect-3/2 w-full rounded-md object-cover">
+            <div class="space-y-4">
+                <p class="text-sm font-semibold uppercase tracking-wide text-main">Tout au long de la journée</p>
+                <h2 id="snack-title" class="text-2xl font-semibold text-text md:text-4xl">Le snack de Bomotel</h2>
+                <p class="leading-relaxed text-text-secondary">Tout au long de la journée, nous vous invitons à venir vous régaler en profitant des <strong class="font-semibold text-text">douceurs salées et sucrées</strong> à la carte de notre <strong class="font-semibold text-text">snack</strong>. Vous y retrouverez : chips, tartinades, terrines, fromages, planchettes du terroir, brioches artisanales, fondant au chocolat et bien d’autres.</p>
+                <p class="leading-relaxed text-text-secondary">Vous pourrez vous installer dans l’un des <strong class="font-semibold text-text">salons</strong> ou dans la <strong class="font-semibold text-text">cour intérieure</strong>, et profiter d’un moment de gourmandise et de simplicité, en solitaire, avec les autres voyageurs ou votre famille.</p>
+                {# Remplacer ce lien par la carte dès que le document sera disponible. #}
+                <a href="{{ path('app_contact') }}" class="inline-flex rounded-md py-2 font-semibold text-main underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-main">Demander la carte des snacks</a>
+            </div>
+        </section>
+
+        <section class="grid items-center gap-6 border-b-2 border-main py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="breakfast-title">
+            <div class="space-y-4">
+                <p class="text-sm font-semibold uppercase tracking-wide text-main">Petit-déjeuner</p>
+                <h2 id="breakfast-title" class="text-2xl font-semibold text-text md:text-4xl">Le buffet sucré-salé</h2>
+                <p class="font-semibold text-main">De 7h à 9h30 · 11,50 €</p>
+                <p class="leading-relaxed text-text-secondary">À partir de 7h et jusqu’à 9h30, un petit-déjeuner est servi dans notre Hôtel Bomotel, dans la salle de petit-déjeuner au rez-de-chaussée.</p>
+                <p class="leading-relaxed text-text-secondary">Pour 11,50 €, venez découvrir à volonté des spécialités locales (confiture, fromage, charcuteries, miels…), mais également des gâteaux maison (cake au citron, gâteau au chocolat…), des viennoiseries cuites sur place ainsi que notre pain ! Et bien d’autres encore. À vos papilles !</p>
+                <p class="border-l-2 border-main pl-4 leading-relaxed text-text-secondary"><strong class="font-semibold text-text">Sur réservation</strong> le soir à l’arrivée, pour répondre à toutes vos envies plus facilement.</p>
+            </div>
+            {# Remplacer cet emplacement par les photos du buffet. #}
+            <div class="flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-md border border-main/25 bg-main/5 p-6 text-center text-main">
+                <i class="bi bi-cup-hot text-5xl" aria-hidden="true"></i>
+                <p class="font-semibold">Le buffet en images</p>
+                <p class="text-sm text-text-secondary">Photos à venir</p>
+            </div>
+        </section>
+
+        <section class="grid items-center gap-6 py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="dinner-title">
+            {# Remplacer cet emplacement par les photos des plats. #}
+            <div class="order-2 flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-md border border-main/25 bg-main/5 p-6 text-center text-main md:order-1">
+                <i class="bi bi-fork-knife text-5xl" aria-hidden="true"></i>
+                <p class="font-semibold">Le dîner en images</p>
+                <p class="text-sm text-text-secondary">Photos à venir</p>
+            </div>
+            <div class="order-1 space-y-4 md:order-2">
+                <p class="text-sm font-semibold uppercase tracking-wide text-main">Dîner soirée-étape</p>
+                <h2 id="dinner-title" class="text-2xl font-semibold text-text md:text-4xl">Le dîner au Bomotel</h2>
+                <p class="font-semibold text-main">À partir de 19h · 20 €</p>
+                <p class="leading-relaxed text-text-secondary">À partir de 19h, nous vous proposons de vous installer dans notre salle pour découvrir un menu sur mesure : entrée, plat et dessert pour 20 €.</p>
+                <p class="leading-relaxed text-text-secondary">Le menu est à découvrir chaque jour en fonction des saisons. <strong class="font-semibold text-text">Menu unique sur réservation !</strong></p>
+            </div>
+        </section>
+
+        <section data-controller="package-modal" class="mb-8 rounded-md bg-main px-5 py-8 text-center text-bg md:mb-12 md:px-8 md:py-10" aria-labelledby="package-title">
+            <p class="mb-2 text-sm font-semibold uppercase tracking-wide">Votre soirée-étape</p>
+            <h2 id="package-title" class="text-2xl font-semibold md:text-3xl">Dîner, nuit et petit-déjeuner</h2>
+            <p class="mt-3 text-xl font-bold">95,99 € par personne</p>
+            <button type="button" data-action="package-modal#open" aria-haspopup="dialog" class="mt-5 rounded-md bg-bg px-5 py-3 font-bold text-main transition-colors hover:bg-default focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-default">Découvrir le forfait</button>
+
+            <dialog data-package-modal-target="dialog" aria-labelledby="package-dialog-title" class="fixed inset-0 m-auto max-h-[90dvh] w-[92vw] max-w-lg overflow-auto rounded-xl bg-bg p-6 text-left text-text shadow-xl backdrop:bg-black/70 md:p-8">
+                <div class="mb-5 flex justify-end">
+                    <button type="button" autofocus data-action="package-modal#close" class="rounded-md px-3 py-2 font-semibold text-main hover:bg-main/10 focus-visible:outline-2 focus-visible:outline-main">Fermer</button>
+                </div>
+                <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-main">Le forfait Bomotel</p>
+                <h2 id="package-dialog-title" class="text-2xl font-bold">Dîner, nuit et petit-déjeuner</h2>
+                <p class="my-5 text-3xl font-bold text-main">95,99 € <span class="text-base font-normal text-text-secondary">par personne</span></p>
+                <ul class="list-disc space-y-2 pl-5 text-text-secondary marker:text-main">
+                    <li>Le dîner</li>
+                    <li>La nuit</li>
+                    <li>Le petit-déjeuner</li>
+                </ul>
+                <a href="{{ path('app_contact') }}" class="mt-6 inline-flex rounded-md bg-main px-4 py-3 font-semibold text-default hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-main">Nous contacter pour réserver</a>
+            </dialog>
+        </section>
+    </main>
+{% endblock %}

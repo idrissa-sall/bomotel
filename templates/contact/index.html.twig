@@ -1,9 +1,16 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello ContactController!{% endblock %}
+{% block title %}Contact | Bomotel{% endblock %}
+
+{% block metatags %}
+    <meta
+        name="description"
+        content="{% block description %}Contactez l’Hôtel Bomotel à Montluçon pour préparer votre séjour ou organiser un événement. Retrouvez nos coordonnées, notre adresse et le formulaire de contact.{% endblock %}"
+    >
+{% endblock %}
 
 {% block body %}
-    <main class="container m-auto">
+    <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <section class="py-5 md:py-10 flex flex-col gap-4 items-start">
             <p class="text-md md:text-lg text-main font-semibold">
                 CONTACT & ACCÈS
@@ -83,7 +90,7 @@
                 {{ form_end(form) }}
             </div>
             <div class="col-span-1 flex items-center justify-center">
-                <img src="{{ asset('images/generated/2.png') }}" alt="Bomotel Montluçon" class="w-full aspect-video md:aspect-4/3 object-cover rounded-md">
+                <img src="{{ asset('images/ext-2.jpeg') }}" alt="Extérieur Bomotel Montluçon" class="w-full aspect-video md:aspect-4/3 object-cover rounded-md">
             </div>
         </section>
     </main>

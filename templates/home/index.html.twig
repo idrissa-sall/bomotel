@@ -1,6 +1,12 @@
 {% extends 'base.html.twig' %}
 
 {% block title %}Hôtel Bomotel Montluçon{% endblock %}
+{% block metatags %}
+    <meta
+        name="description"
+        content="{% block description %}Découvrez l’Hôtel Bomotel à Montluçon : 27 chambres au calme, cinq catégories, services et avis clients. Consultez nos offres et préparez votre séjour.{% endblock %}"
+    >
+{% endblock %}
 
 {% block body %}
     <!-- homepage carousel -->
@@ -8,24 +14,35 @@
         <div class="splide__track">
             <ul class="splide__list">
                 <li class="splide__slide">
-                    <img src="{{ asset('images/generated/1.png') }}" alt="TODO" class="h-[50dvh] md:h-[60dvh] w-full object-cover">
+                    <img src="{{ asset('images/home-1.jpeg') }}" width="2048" height="1536" decoding="async" fetchpriority="high" alt="Accueil 1" class="h-[50dvh] md:h-[60dvh] w-full object-cover">
                 </li>
                 <li class="splide__slide">
-                    <img src="{{ asset('images/generated/2.png') }}" alt="TODO" class="h-[50dvh] md:h-[60dvh] w-full object-cover">
+                    <img src="{{ asset('images/home-2.jpeg') }}" width="2048" height="1536" decoding="async" loading="lazy" alt="Accueil 2" class="h-[50dvh] md:h-[60dvh] w-full object-cover">
+                </li>
+                <li class="splide__slide">
+                    <img src="{{ asset('images/ch-1.jpeg') }}" width="1024" height="768" decoding="async" loading="lazy" alt="Chambre 1" class="h-[50dvh] md:h-[60dvh] w-full object-cover">
                 </li>
             </ul>
         </div>
 
+        <button
+            type="button"
+            class="splide__toggle absolute bottom-4 right-4 z-10 rounded-md bg-main px-3 py-2 text-sm font-semibold text-default focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-default"
+        >
+            <span class="splide__toggle__play">Reprendre le défilement</span>
+            <span class="splide__toggle__pause">Mettre en pause</span>
+        </button>
+
         <div class="pointer-events-none absolute bg-black inset-0 opacity-40" aria-hidden="true"></div>
 
-        <div class="pointer-events-none absolute inset-0 flex flex-col justify-center gap-4 md:px-20 px-4 py-6">
-            <p class="text-md md:text-lg text-bg font-semibold">HÔTEL À MONTLUÇON • CENTRE VILLE • 27 CHAMBRES.</p>
-            <p class="text-2xl md:text-7xl font-bold max-w-2xl text-bg">Dormez en ville.<br/>Réveillez-vous chez vous.</p>
-            <p class="text-md md:text-lg text-default font-extralight">5 catégories de chambres, un atelier ouvert 24h, un spa qui ferme à minuit.</p>
+        <div class="pointer-events-none absolute inset-0 mx-auto flex w-full max-w-7xl flex-col justify-center gap-4 px-4 py-6 sm:px-6 lg:px-8">
+            <p class="text-md md:text-lg text-bg font-semibold text-shadow-xs">HÔTEL À MONTLUÇON • GRAND PARKING • 27 CHAMBRES.</p>
+            <p class="text-2xl md:text-7xl font-bold max-w-2xl text-bg text-shadow-xs">Dormez en ville.<br/>Réveillez-vous comme chez vous.</p>
+            <p class="text-md md:text-lg text-default font-extralight text-shadow-xs">5 catégories de chambres, parking privé, dîner soirée étape</p>
         </div>
     </section>
     <main class="mt-10">
-        <div class="container m-auto">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             <p class="text-text-secondary max-w-2xl text-lg">
                 Bienvenue à l'Hôtel Bomotel, sur toute la période d’ouverture, notre <span class="font-semibold text-main">hôtel</span> vous accueille chaleureusement pour vos escales professionnelles comme touristiques, dans une ambiance maison d’hôtes.
             </p>
@@ -57,38 +74,50 @@
                     <p class="text-main font-semibold text-xl">Bomotel</p>
                     <h1 class="text-text text-xl md:text-4xl font-bold">Vivez une expérience unique,<br/>Hôtel au calme</h1>
                     <p class="text-text-secondary md:max-w-lg font-semibold">
-                        Notre établissement est idéalement situé dans la commune, <span class="text-text font-extrabold">à quelques pas du centre historique</span>, au cœur du centre de la France, tout près des plus belles villes thermales.
+                        Notre établissement est idéalement situé dans la commune de Montluçon, <span class="text-text font-extrabold">à quelques pas du centre historique</span>, au cœur du centre de la France, tout près des plus belles villes thermales.
                     </p>
                     <p class="text-text-secondary font-semibold">
                         Vous profiterez du calme et de la douceur de vivre de l’Auvergne.
                     </p>
                 </div>
                 <div class="col-span-1">
-                    <img src="{{ asset('images/generated/1-1-1.png') }}" alt="TODO" class="aspect-3/2 object-cover w-full rounded-md">
+                    <img src="{{ asset('images/ch-3.jpeg') }}" width="576" height="768" decoding="async" loading="lazy" alt="Chambre au calme" class="aspect-3/2 object-cover w-full rounded-md contrast-125">
                 </div>
             </section>
 
             <section class="border-b-2 border-main py-5 md:py-10">
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 justify-center">
                     <div class="col-span-1 flex flex-col gap-2">
-                        <img src="{{ asset('images/generated/1-1-1.png') }}" alt="TODO" class="w-full aspect-square object-cover rounded-md">
+                        <img src="{{ asset('images/home-3.jpeg') }}" width="2048" height="1536" decoding="async" loading="lazy" alt="Accueil Bomotel" class="w-full aspect-square object-cover rounded-md">
                         <p class="text-text-secondary text-sm font-light">
                             Confortable, Pratique, Agréable
                         </p>
                         <p class="text-main text-xl md:text-2xl font-semibold">
-                            Les services 3 étoiles
+                            <a
+                                href="{{ path('app_three_stars') }}"
+                                title="Voir les services 3 étoiles"
+                                class="underline-offset-4 hover:underline
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-main"
+                            >Les services 3 étoiles</a>
                         </p>
                         <p class="text-text-secondary text-sm">
                             Pour que vous puissiez pleinement profiter, nous vous proposons <span class="text-text font-extrabold">une large panoplie de prestations 3 étoiles</span>: petit-déjeuner, salons agréables, organisation d’événements, solutions de restauration et bien d’autres.
                         </p>
                     </div>
                     <div class="col-span-1 flex flex-col gap-2">
-                        <img src="{{ asset('images/generated/1-1-1.png') }}" alt="TODO" class="w-full aspect-square object-cover rounded-md">
+                        <img src="{{ asset('images/ch-2.jpeg') }}" width="576" height="768" decoding="async" loading="lazy" alt="5 catégorie de chambre" class="w-full aspect-square object-cover rounded-md">
                         <p class="text-text-secondary text-sm font-light">
                             Single, Double, Triple, Quadruple, Familiale
                         </p>
                         <p class="text-main text-xl md:text-2xl font-semibold">
-                            Les 27 chambres
+                            <a
+                                href="{{ path('app_rooms') }}"
+                                title="Voir les services 3 étoiles"
+                                class="underline-offset-4 hover:underline
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-main"
+                            >Les 27 chambres</a>
                         </p>
                         <p class="text-text-secondary text-sm">
                             Dans notre <span class="text-text font-extrabold">hôtel Bomotel</span>, nous disposons de <span class="text-text font-extrabold">27 chambres</span> pouvant accueillir <span class="text-text font-extrabold">une à cinq personnes</span>. Nos canapés sont de vrais lits.
@@ -96,24 +125,36 @@
                         </p>
                     </div>
                     <div class="col-span-1 flex flex-col gap-2">
-                        <img src="{{ asset('images/generated/1-1-1.png') }}" alt="TODO" class="w-full aspect-square object-cover rounded-md">
+                        <img src="{{ asset('images/ext-1.jpeg') }}" width="1500" height="2000" decoding="async" loading="lazy" alt="Extérieur Bomotel" class="w-full aspect-square object-cover rounded-md">
                         <p class="text-text-secondary text-sm font-light">
                             Preserver, Diminuer, Optimiser
                         </p>
                         <p class="text-main text-xl md:text-2xl font-semibold">
-                            L’éco-Engagement
+                            <a
+                                href="{{ path('app_eco_eng') }}"
+                                title="Voir les services 3 étoiles"
+                                class="underline-offset-4 hover:underline
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-main"
+                            >L’éco-Engagement</a>
                         </p>
                         <p class="text-text-secondary text-sm">
                             À l’Hôtel Bomotel, nous sommes impliqués dans <span class="text-text font-extrabold">le respect de l’environnement</span>. Pour ce faire, nous vous proposons des escales en <span class="text-text font-extrabold">slow tourisme</span> et nous mettons en place <span class="text-text font-extrabold">différentes actions au quotidien</span>.
                         </p>
                     </div>
                     <div class="col-span-1 flex flex-col gap-2">
-                        <img src="{{ asset('images/generated/1-1-1.png') }}" alt="TODO" class="w-full aspect-square object-cover rounded-md">
+                        <img src="{{ asset('images/sna-1.jpeg') }}" width="1536" height="2048" decoding="async" loading="lazy" alt="Le Snacking" class="w-full aspect-square object-cover rounded-md">
                         <p class="text-text-secondary text-sm font-light">
                             Manger, Partager, Profiter
                         </p>
                         <p class="text-main text-xl md:text-2xl font-semibold">
-                            Le Snacking
+                            <a
+                                href="{{ path('app_snacking') }}"
+                                title="Voir les services 3 étoiles"
+                                class="underline-offset-4 hover:underline
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-main"
+                            >Le Snacking</a>
                         </p>
                         <p class="text-text-secondary text-sm">
                             Du petit-déjeuner au dîner, vous retrouverez, dans notre hôtel, <span class="text-text font-extrabold">différentes solutions de restauration</span>, qui raviront tous les appétits et toutes les envies. Des moments de convivialité vous sont promis.
@@ -122,61 +163,49 @@
                 </div>
             </section>
 
-            <section class="py-5 md:py-10">
-                <p class="text-main font-light text-sm mb-4">
-                    Les avis clients
-                </p>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
-                    <div class="col-span-1 flex flex-col gap-1">
-                        <p class="text-text font-semibold text-lg md:text-xl">
-                            &ldquo;Arrivée à 1h du matin, on m'a fait un thé. Je ne réserve plus ailleurs à Lyon.&rdquo;
-                        </p>
-                        <p class="text-text-secondary font-semibold text-sm">
-                            — Salomé D., quatre séjours
-                        </p>
+            {% if notices is not empty %}
+                <section class="py-5 md:py-10">
+                    <p class="text-main font-light text-sm mb-4">
+                        Les avis clients
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
+                        {% for notice in notices %}
+                            <figure class="col-span-1 flex flex-col gap-1">
+                                <blockquote class="text-text font-semibold text-lg md:text-xl">
+                                    <p>&ldquo;{{ notice.msg }}&rdquo;</p>
+                                </blockquote>
+                                <figcaption class="text-text-secondary font-semibold text-sm">
+                                    — {{ notice.name }}
+                                </figcaption>
+                            </figure>
+                        {% endfor %}
                     </div>
-                    <div class="col-span-1 flex flex-col gap-1">
-                        <p class="text-text font-semibold text-lg md:text-xl">
-                            &ldquo;La chambre la plus silencieuse que j'aie eue en centre-ville. Et le wifi tient les visios.&rdquo;
-                        </p>
-                        <p class="text-text-secondary font-semibold text-sm">
-                            — Marc T., voyage d'affaires
-                        </p>
-                    </div>
-                    <div class="col-span-1 flex flex-col gap-1">
-                        <p class="text-text font-semibold text-lg md:text-xl">
-                            &ldquo;On a fait notre séminaire dans l'atelier. Personne n'a regardé son téléphone.&rdquo;
-                        </p>
-                        <p class="text-text-secondary font-semibold text-sm">
-                            — Inès R., directrice de studio
-                        </p>
-                    </div>
-                </div>
-                <p class="text-right mt-4">
-                    <a href="#" class="text-accent underline font-light text-sm mb-4">
-                        Voir tous les avis <i class="bi bi-arrow-right"></i>
-                    </a>
-                </p>
-            </section>
+                    <p class="text-right mt-4">
+                        <a href="https://www.google.fr/travel/hotels/entity/ChgI2PG7q6egzPeMARoLL2cvMXRmazNzNWwQAQ/reviews?g2lb=4208993%2C4253230%2C4253565%2C4254308%2C4258168%2C4260007%2C4270442%2C4274032%2C4282357%2C4285990%2C4287183%2C4288815%2C4291317%2C4296056%2C4256178%2C4265427%2C4270859%2C4272931%2C4284970%2C4291517%2C4292954%2C4293023&hl=fr&gl=fr&un=1&rp=OAJAAEgB&ictx=1&sa=X&tcfs=EgBSAA&utm_campaign=sharing&utm_medium=link&utm_source=htls&ts=CAEaIAoCGgASGhIUCgcI6g8QDBgREgcI6g8QDBgSGAEyAhAAKgkKBToDRVVSGgA&ei=t6nTaty_KLzIjrAPzPWT0AY&ap=ugEGcHJpY2Vz" target="_blank" title="Avis Google" class="text-main underline text-sm">Avis Google</a> • <a href="https://www.contact-hotel.com/hotel-france/6897/hotel-bomotel-montlucon/#avis-client" title="Avis contact hôtel" target="_blank" class="text-accent underline text-sm">Avis Contact Hôtel</a>
+                    </p>
+                </section>
+            {% endif %}
         </div>
 
-        <section class="px-5 md:px-10 py-5 md:py-10 bg-accent space-y-5">
-            <h1 class="text-bg text-xl md:text-4xl md:max-w-2xl font-semibold">
-                Réservez dès maintenant, Par téléphone, par mail ou via le formulaire de contact.
-            </h1>
-            <p class="text-bg md:max-w-2xl font-semibold">
-                Vous obtiendrez votre escale au meilleur prix à l’hotel Bomotel, votre hôtel à Montluçon.
-            </p>
-            {% include('partials/primary-button-link.html.twig')
+        <section class="py-5 md:py-10 bg-accent">
+            <div class="mx-auto w-full max-w-7xl space-y-5 px-4 sm:px-6 lg:px-8">
+                <h1 class="text-bg text-xl md:text-4xl md:max-w-2xl font-semibold">
+                    Réservez dès maintenant, Par téléphone, par mail ou via le formulaire de contact.
+                </h1>
+                <p class="text-bg md:max-w-2xl font-semibold">
+                    Vous obtiendrez votre escale au meilleur prix à l’hotel Bomotel, votre hôtel à Montluçon.
+                </p>
+                {% include('partials/primary-button-link.html.twig')
                 with {
-                    href: '#',
-                    title: 'TODO',
+                    href: 'https://www.contact-hotel.com/hotel-france/6897/hotel-bomotel-montlucon/',
+                    title: 'Réserver via contact hôtel',
                     label: 'Commencer ma réservation',
                 } only
             %}
+            </div>
         </section>
 
-        <div class="container m-auto">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             <section class="py-5 md:py-10 space-y-4">
                 <h1 class="text-text font-semibold text-lg md:text-2xl">Nous trouver</h1>
 

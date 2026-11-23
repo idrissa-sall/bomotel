@@ -1,0 +1,84 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nos engagements écoresponsables à Montluçon | Bomotel{% endblock %}
+{% block metatags %}
+    <meta name="description" content="{% block description %}Découvrez les engagements du Bomotel à Montluçon : économies d’eau et d’énergie, réduction des déchets, produits locaux et gestes pour un tourisme durable.{% endblock %}">
+{% endblock %}
+
+{% block body %}
+    <header class="border-t-2 border-default bg-main text-bg">
+        <div class="mx-auto w-full max-w-7xl space-y-3 px-4 py-8 sm:px-6 md:py-12 lg:px-8">
+            <p class="text-sm font-semibold tracking-widest">L’ÉCO-ENGAGEMENT</p>
+            <h1 class="text-3xl font-bold md:text-5xl">Réduire, limiter, maîtriser</h1>
+            <p class="max-w-2xl text-base md:text-lg">De petites actions au quotidien, pour un tourisme plus durable.</p>
+        </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <section class="grid grid-cols-1 items-center gap-6 border-b-2 border-main py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="eco-introduction">
+            <img src="{{ asset('images/ext-1.jpeg') }}" alt="Les extérieurs de l’Hôtel Bomotel à Montluçon" class="aspect-3/2 w-full rounded-md object-cover" decoding="async">
+            <div class="space-y-4">
+                <p class="text-sm font-semibold uppercase tracking-wide text-main">Nos engagements au quotidien</p>
+                <h2 id="eco-introduction" class="text-2xl font-semibold text-text md:text-4xl">Hôtel éco-friendly Bomotel</h2>
+                <p class="leading-relaxed text-text-secondary">À l’Hôtel, nous faisons de notre mieux chaque jour pour promouvoir le <strong class="font-semibold text-text">tourisme durable</strong> et <strong class="font-semibold text-text">réduire l’impact du tourisme</strong> sur la planète.</p>
+                <p class="leading-relaxed text-text-secondary">Pour ce faire, nous mettons en place différentes <strong class="font-semibold text-text">petites actions au quotidien</strong>. Vous êtes invité à suivre le mouvement.</p>
+                <p class="leading-relaxed text-text-secondary">Toute notre équipe se tient à votre disposition pour répondre à vos questions sur nos petits gestes et pour échanger avec vous sur ce sujet aussi urgent qu’important.</p>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 gap-6 py-8 md:grid-cols-2 md:gap-8 md:py-12">
+            <section class="rounded-md border border-main/25 p-5 md:p-7" aria-labelledby="eco-water">
+                <h2 id="eco-water" class="mb-5 flex items-start gap-3 text-xl font-semibold text-main md:text-2xl"><i class="bi bi-droplet shrink-0" aria-hidden="true"></i>Réduire la consommation d’eau</h2>
+                <ul class="list-disc space-y-3 pl-5 leading-relaxed text-text-secondary marker:text-main">
+                    <li>Installation d’<strong class="font-semibold text-text">économiseurs d’eau</strong></li>
+                    <li>Nettoyage des serviettes à la demande et non quotidiennement</li>
+                    <li>Préférence pour des douches plutôt que des baignoires</li>
+                    <li>Mise en place d’un <strong class="font-semibold text-text">système de récupération des eaux de pluie</strong> pour un arrosage raisonné</li>
+                </ul>
+            </section>
+            <section class="rounded-md border border-main/25 p-5 md:p-7" aria-labelledby="eco-waste">
+                <h2 id="eco-waste" class="mb-5 flex items-start gap-3 text-xl font-semibold text-main md:text-2xl"><i class="bi bi-recycle shrink-0" aria-hidden="true"></i>Limiter notre production de déchets</h2>
+                <ul class="list-disc space-y-3 pl-5 leading-relaxed text-text-secondary marker:text-main">
+                    <li><strong class="font-semibold text-text">Tri sélectif</strong> des déchets</li>
+                    <li>Récupération et recyclage des déchets dangereux (batteries, piles, ampoules…)</li>
+                    <li><strong class="font-semibold text-text">Réduction des emballages</strong> pour le petit-déjeuner et choix de produits d’hygiène rechargeables</li>
+                    <li>Suppression des produits en portion individuelle dans la mesure du possible</li>
+                </ul>
+            </section>
+            <section class="rounded-md border border-main/25 p-5 md:p-7" aria-labelledby="eco-energy">
+                <h2 id="eco-energy" class="mb-5 flex items-start gap-3 text-xl font-semibold text-main md:text-2xl"><i class="bi bi-lightning-charge shrink-0" aria-hidden="true"></i>Maîtriser la consommation d’énergie</h2>
+                <ul class="list-disc space-y-3 pl-5 leading-relaxed text-text-secondary marker:text-main">
+                    <li>Installation de <strong class="font-semibold text-text">détecteurs de mouvement</strong> dans les espaces communs</li>
+                    <li>Utilisation d’<strong class="font-semibold text-text">ampoules LED</strong> basse consommation dans tout l’hôtel</li>
+                    <li>Appareils ménagers de classe A ou B pour les renouvellements</li>
+                    <li><strong class="font-semibold text-text">Favoriser la mobilité douce</strong> : marche, vélo, transports en commun, covoiturage</li>
+                    <li>Suivi régulier des kWh et m³ consommés</li>
+                </ul>
+            </section>
+            <section class="rounded-md border border-main/25 p-5 md:p-7" aria-labelledby="eco-social">
+                <h2 id="eco-social" class="mb-5 flex items-start gap-3 text-xl font-semibold text-main md:text-2xl"><i class="bi bi-people shrink-0" aria-hidden="true"></i>Plus de responsabilités sociétales</h2>
+                <ul class="list-disc space-y-3 pl-5 leading-relaxed text-text-secondary marker:text-main">
+                    <li>Sensibilisation des employés et des clients pour appliquer au mieux nos engagements</li>
+                    <li>Petit-déjeuner favorisant les <strong class="font-semibold text-text">circuits courts</strong> et les <strong class="font-semibold text-text">produits locaux, bio</strong> dans la mesure du possible</li>
+                    <li>Réduction du gaspillage</li>
+                    <li>Choix de <strong class="font-semibold text-text">produits d’entretien écologiques</strong> et aucun insecticide dans notre jardin</li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="mb-8 rounded-md border-2 border-main p-5 md:mb-12 md:p-8" aria-labelledby="eco-guest">
+            <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-main">Ensemble, pendant votre séjour</p>
+            <h2 id="eco-guest" class="mb-6 text-2xl font-semibold text-text md:text-3xl">Ce que vous pouvez faire</h2>
+            <ul class="grid list-disc grid-cols-1 gap-x-10 gap-y-4 pl-5 leading-relaxed text-text-secondary marker:text-main md:grid-cols-2">
+                <li>Pour vos déplacements, pensez au <strong class="font-semibold text-text">covoiturage</strong> ou au <strong class="font-semibold text-text">vélo</strong></li>
+                <li>Pensez à éteindre les lumières lorsque vous sortez de votre chambre</li>
+                <li>Pensez à nous signaler toute anomalie visible (fuite d’eau…)</li>
+                <li>Pensez à faire le <strong class="font-semibold text-text">tri sélectif</strong> (conteneurs accessibles)</li>
+                <li>Si vous restez plusieurs nuits, pensez à réutiliser vos serviettes en les posant sur le porte-serviette et ne les changer que si nécessaire. Pour cela, déposez-les dans le bac de douche ou la baignoire.</li>
+                <li>Ne laissez pas couler l’eau du robinet inutilement</li>
+                <li>Évitez de laisser le chauffage allumé si vous aérez votre chambre</li>
+                <li><strong class="font-semibold text-text">Préservez le calme</strong> dans les parties communes de notre hôtel écoresponsable à Montluçon</li>
+            </ul>
+        </section>
+    </main>
+{% endblock %}

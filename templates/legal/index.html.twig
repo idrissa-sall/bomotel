@@ -1,0 +1,76 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Mentions légales | Hôtel Bomotel Montluçon{% endblock %}
+{% block metatags %}
+    <meta name="description" content="{% block description %}Informations sur l’éditeur et l’hébergement du site de l’Hôtel Bomotel à Montluçon, les contenus et les contacts utiles.{% endblock %}">
+    {# Retirer noindex une fois les informations manquantes renseignées et validées. #}
+    <meta name="robots" content="noindex, follow">
+{% endblock %}
+
+{% block body %}
+    <header class="border-t-2 border-default bg-main text-bg">
+        <div class="mx-auto w-full max-w-7xl space-y-3 px-4 py-8 sm:px-6 md:py-12 lg:px-8">
+            <p class="text-sm font-semibold tracking-widest">INFORMATIONS LÉGALES</p>
+            <h1 class="text-3xl font-bold md:text-5xl">Mentions légales</h1>
+            <p class="max-w-2xl">Hôtel Bomotel · Montluçon</p>
+        </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-7xl space-y-8 px-4 py-8 sm:px-6 md:space-y-10 md:py-12 lg:px-8">
+        <aside class="rounded-md border-2 border-main p-5 text-text" aria-label="Document en préparation">
+            <p class="font-semibold text-main">Version à compléter avant publication</p>
+            <p class="mt-2 leading-relaxed">Les champs « À compléter » doivent être renseignés et vérifiés par l’exploitant. Cette page ne constitue pas encore des mentions légales finalisées. Le blocage de son indexation ne remplace pas cette vérification.</p>
+        </aside>
+
+        <section class="space-y-4 border-b border-main/25 pb-8" aria-labelledby="legal-editor">
+            <h2 id="legal-editor" class="text-2xl font-semibold text-main">1. Éditeur du site</h2>
+            <p class="leading-relaxed text-text-secondary">Ce site présente l’Hôtel Bomotel, ses catégories de chambres, ses services, ses expériences et ses engagements, et permet d’adresser une demande à l’établissement.</p>
+            <dl class="grid gap-x-8 gap-y-3 text-text-secondary sm:grid-cols-2">
+                <div><dt class="font-semibold text-text">Enseigne</dt><dd>Hôtel Bomotel</dd></div>
+                <div><dt class="font-semibold text-text">Dénomination de l’exploitant</dt><dd>À compléter</dd></div>
+                <div><dt class="font-semibold text-text">Forme juridique et capital, si applicable</dt><dd>À compléter</dd></div>
+                <div><dt class="font-semibold text-text">Siège social</dt><dd>À compléter — à distinguer de l’adresse de l’hôtel si nécessaire</dd></div>
+                <div><dt class="font-semibold text-text">SIREN et immatriculation RCS / RNE</dt><dd>À compléter</dd></div>
+                <div><dt class="font-semibold text-text">Numéro de TVA, si applicable</dt><dd>À compléter</dd></div>
+                <div><dt class="font-semibold text-text">Email de contact</dt><dd>À compléter</dd></div>
+                <div><dt class="font-semibold text-text">Directeur de la publication</dt><dd>À compléter</dd></div>
+            </dl>
+            <address class="not-italic leading-relaxed text-text-secondary">
+                Hôtel Bomotel<br>2 route de Moulins<br>03100 Montluçon, France<br>
+                Téléphone : <a href="tel:+33470057622" class="text-main underline underline-offset-4">+33 4 70 05 76 22</a>
+            </address>
+            <a href="{{ path('app_contact') }}" class="inline-block rounded-sm py-2 font-semibold text-main underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-main">Accéder au formulaire de contact</a>
+        </section>
+
+        <section class="space-y-4 border-b border-main/25 pb-8" aria-labelledby="legal-host">
+            <h2 id="legal-host" class="text-2xl font-semibold text-main">2. Hébergement</h2>
+            <p class="leading-relaxed text-text-secondary">À compléter : dénomination juridique de l’hébergeur, adresse postale et numéro de téléphone, conformément au contrat d’hébergement. Le prestataire évoqué pour le projet est IONOS ; ses coordonnées contractuelles doivent être confirmées.</p>
+        </section>
+
+        <section class="space-y-4 border-b border-main/25 pb-8" aria-labelledby="legal-content">
+            <h2 id="legal-content" class="text-2xl font-semibold text-main">3. Contenus et propriété intellectuelle</h2>
+            <p class="leading-relaxed text-text-secondary">Les textes, photographies, logos et autres éléments du site sont susceptibles d’être protégés par des droits de propriété intellectuelle. Leur réutilisation doit respecter les droits de leurs titulaires et les exceptions prévues par la loi.</p>
+            <p class="leading-relaxed text-text-secondary">Crédits des photographies, créations graphiques et éventuelles licences : à compléter après vérification des droits sur les contenus publiés.</p>
+        </section>
+
+        <section class="space-y-4 border-b border-main/25 pb-8" aria-labelledby="legal-booking">
+            <h2 id="legal-booking" class="text-2xl font-semibold text-main">4. Informations et réservations</h2>
+            <p class="leading-relaxed text-text-secondary">Le site présente les chambres, prestations et tarifs de l’établissement. Une demande envoyée par le formulaire de contact ne constitue pas, à elle seule, une confirmation de réservation. Les disponibilités et conditions applicables sont à confirmer auprès de l’hôtel ou du service de réservation utilisé.</p>
+            <p class="leading-relaxed text-text-secondary">Certains liens conduisent vers des sites externes, notamment Contact Hôtel et les réseaux sociaux. Leurs propres conditions et informations sur la protection des données s’appliquent lors de leur utilisation.</p>
+        </section>
+
+        <section class="space-y-4 border-b border-main/25 pb-8" aria-labelledby="legal-privacy">
+            <h2 id="legal-privacy" class="text-2xl font-semibold text-main">5. Données personnelles et services tiers</h2>
+            <p class="leading-relaxed text-text-secondary">Le formulaire de contact recueille le nom, l’adresse email, le sujet et le message afin de permettre le traitement de la demande. Le site comporte également un espace d’administration réservé aux personnes autorisées.</p>
+            <p class="leading-relaxed text-text-secondary">Information sur les traitements à finaliser avant publication : identité du responsable, base juridique, destinataires, durées de conservation, droits applicables et modalités d’exercice, éventuels transferts hors de l’Union européenne et contact dédié. Une information adaptée doit aussi accompagner le formulaire de contact.</p>
+            <p class="leading-relaxed text-text-secondary">Le site intègre une carte Google Maps et charge certaines ressources auprès de prestataires externes. Les cookies, traceurs et échanges avec ces services doivent être recensés pour fournir une information exacte et mettre en place le consentement lorsqu’il est requis.</p>
+            <p class="leading-relaxed text-text-secondary">Pour toute information sur la protection des données ou pour déposer une réclamation : <a href="https://www.cnil.fr/" class="text-main underline underline-offset-4">Commission nationale de l’informatique et des libertés (CNIL)</a>.</p>
+        </section>
+
+        <section class="space-y-4" aria-labelledby="legal-mediation">
+            <h2 id="legal-mediation" class="text-2xl font-semibold text-main">6. Réclamations et médiation de la consommation</h2>
+            <p class="leading-relaxed text-text-secondary">Pour une réclamation concernant un séjour ou une prestation, contactez d’abord l’établissement par ses coordonnées ci-dessus.</p>
+            <p class="leading-relaxed text-text-secondary">Médiateur de la consommation désigné par l’exploitant : à compléter avec son nom, son adresse postale, son site internet et les modalités de saisine applicables. Ne pas indiquer un organisme sans vérifier l’adhésion ou la convention de l’établissement.</p>
+        </section>
+    </main>
+{% endblock %}

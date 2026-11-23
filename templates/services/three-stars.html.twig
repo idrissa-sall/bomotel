@@ -1,0 +1,167 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Services 3 étoiles | Bomotel{% endblock %}
+{% block metatags %}
+    <meta
+        name="description"
+        content="{% block description %}Découvrez les services 3 étoiles de l’Hôtel Bomotel à Montluçon : petit-déjeuner, restauration, parking privé gratuit, jardin et Wi-Fi fibre.{% endblock %}"
+    >
+{% endblock %}
+
+{% block body %}
+    <header class="border-t-2 border-default bg-main text-bg">
+        <div class="mx-auto w-full max-w-7xl space-y-3 px-4 py-8 sm:px-6 md:py-12 lg:px-8">
+            <p class="text-sm font-semibold tracking-widest">BELLES PRESTATIONS ET PETITES ATTENTIONS</p>
+            <h1 class="text-3xl font-bold md:text-5xl">Nos services 3 étoiles à Montluçon</h1>
+            <p class="max-w-2xl text-base md:text-lg">Tout pour profiter de votre séjour au Bomotel.</p>
+        </div>
+    </header>
+    <main class="py-4 md:py-6">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 border-b-2 border-main py-5 md:py-10">
+                <div class="col-span-1">
+                    <img src="{{ asset('images/sna-1.jpeg') }}" alt="Espace de restauration de l’Hôtel Bomotel" width="1536" height="2048" decoding="async" fetchpriority="high" class="w-full aspect-3/2 md:aspect-video object-cover rounded-md">
+                </div>
+                <div class="col-span-1 space-y-5 flex flex-col justify-center">
+                    <div>
+                        <p class="text-main font-semibold text-sm">
+                            BELLES PRESTATIONS ET PETITES ATTENTIONS
+                        </p>
+                        <h2 class="text-text text-2xl md:text-4xl font-semibold">
+                            Boutique-Hôtel Bomotel
+                        </h2>
+                    </div>
+                    <p class="text-text-secondary text-base leading-relaxed">
+                        L’Hôtel Bomotel  est ouvert tout au long de l’année.
+                    </p>
+                    <p class="text-text-secondary text-base leading-relaxed">
+                        Notre boutique-hôtel à Montluçon répond à toutes vos envies et à tous vos besoins. Nous sommes le pied-à-terre parfait pour vos voyages d’affaires, vos étapes sur le Cher, vos séjours touristiques au cœur de l’Allier, vos vacances en Auvergne.
+                    </p>
+                    <p class="text-main text-lg leading-relaxed">
+                        Profitez de l’ambiance conviviale de notre établissement dans les salons confortables et le jardin agréable.
+                    </p>
+                </div>
+            </section>
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-y-6 border-b-2 border-main py-5 md:py-10">
+                <div class="col-span-1 text-center space-y-2 md:border-r md:border-main md:px-4">
+                    <i class="bi bi-fork-knife text-4xl md:text-7xl text-main block" aria-hidden="true"></i>
+                    
+                    <p class="text-text font-semibold text-sm">
+                        Petit-déjeuner, Snacking, Pique-nique, Soirée-étape
+                    </p>
+                    <h2 class="text-main font-semibold text-xl md:text-2xl">
+                        LES SOLUTIONS GOURMANDES
+                    </h2>
+                    <p class="text-text-secondary text-sm leading-relaxed">
+                        Dans notre boutique-hôtel 3 étoiles, nous régalons vos papilles tout au long de la journée.
+                        Le matin, vous vous réveillerez avec un généreux buffet de petit-déjeuner. Pour des instants de convivialité, nous vendons des planches apéritives et des boissons rafraîchissantes et locales. Un service de snacking est également disponible.
+                        Nous proposons également le dîner en soirée étape, en menu unique (entrée – plat – dessert). 
+                        Profitez et dégustez des produits locaux, savoureux, artisanaux et délicieux.
+                    </p>
+                </div>
+                <div class="col-span-1 text-center space-y-2 border-t border-main/25 pt-6 md:border-t-0 md:px-4 md:pt-0">
+                    <i class="bi bi-p-circle text-4xl md:text-7xl text-main block" aria-hidden="true"></i>
+                    
+                    <p class="text-text font-semibold text-sm">
+                        Voiture, Vélos, Camionnettes
+                    </p>
+                    <h2 class="text-main font-semibold text-xl md:text-2xl">
+                        LE STATIONNEMENT AISÉ
+                    </h2>
+                    <p class="text-text-secondary text-sm leading-relaxed">
+                        Dans notre hôtel avec jardin à Montluçon, nous proposons à nos voyageurs un parking privé gratuit et sous vidéo-surveillance.
+                        Des bornes de recharge pour les voitures électriques seront bientôt disponibles.
+                    </p>
+                </div>
+            </section>
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 border-b-2 border-main py-5 md:py-10">
+                <div class="col-span-1 space-y-5 flex flex-col justify-center">
+                    <div>
+                        <p class="text-main font-semibold text-sm">
+                            UN PETIT HAVRE DE PAIX
+                        </p>
+                        <h2 class="text-text text-2xl md:text-4xl font-semibold">
+                            Le jardin apaisant
+                        </h2>
+                    </div>
+                    <p class="text-text-secondary text-base leading-relaxed">
+                        Notre hôtel 3 étoiles à Montluçon propose un espace apaisant. Vous apprécierez de vous poser sur les salons de jardin ou de faire une sieste sur l’un des transats.
+                    </p>
+                    <p class="text-main text-lg leading-relaxed">
+                        Ce petit coin de verdure en pleine ville est un véritable cocon de douceur, de calme et de quiétude.
+                    </p>
+                </div>
+                <div class="col-span-1">
+                    <img src="{{ asset('images/ext-1.jpeg') }}" alt="Les extérieurs de l’Hôtel Bomotel" width="1500" height="2000" decoding="async" loading="lazy" class="w-full aspect-3/2 md:aspect-video object-cover rounded-md">
+                </div>
+            </section>
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 py-5 md:py-10">
+                <div class="col-span-1">
+                    <img src="{{ asset('images/home-3.jpeg') }}" alt="Espace d’accueil de l’Hôtel Bomotel" width="2048" height="1536" decoding="async" loading="lazy" class="w-full aspect-3/2 md:aspect-video object-cover rounded-md">
+                </div>
+                <div class="col-span-1 space-y-5 flex flex-col justify-center">
+                    <div>
+                        <p class="text-main font-semibold text-sm">
+                            NOTRE ÉQUIPE EST À L’ÉCOUTE
+                        </p>
+                        <h2 class="text-text text-2xl md:text-4xl font-semibold">
+                            La réception
+                        </h2>
+                    </div>
+                    <p class="text-text-secondary text-base leading-relaxed">
+                        Des questions ? Besoin d’en apprendre plus sur notre hôtel avec parking ? Envie de connaître toutes les bonnes adresses autour de notre boutique-hôtel à Montluçon ? Rendez-vous à la réception.
+                    </p>
+                    <p class="text-text-secondary text-base leading-relaxed">
+                        La réception est ouverte tous les jours de 7h à 12h et de 16h à 20h. Nous pourrons vous conseiller et vous aiguiller !
+                    </p>
+                    <p class="text-main text-lg leading-relaxed">
+                        Rencontrez vos hôtes à la réception de l’Hôtel Bomotel !
+                    </p>
+                </div>
+            </section>
+            <section class="space-y-6 rounded-md border-2 border-main p-5 md:p-8">
+                <h2 class="text-text text-2xl md:text-4xl font-semibold">
+                    Votre séjour en pratique
+                </h2>
+
+                <div class="grid grid-cols-1 divide-y divide-main md:grid-cols-3 md:divide-x md:divide-y-0">
+                    <div class="space-y-2 pb-4 md:pr-4 md:pb-0">
+                        <h3 class="text-main font-semibold">Arrivée et départ</h3>
+                        <p class="text-text-secondary text-sm leading-relaxed">
+                            L’arrivée s’organise à partir de 16h et le départ, avant 11h.
+                            Une arrivée est possible à partir de 15h ou après 20h sur demande
+                            et en fonction des disponibilités.
+                        </p>
+                    </div>
+
+                    <div class="space-y-2 py-4 md:px-4 md:py-0">
+                        <h3 class="text-main font-semibold">Réception</h3>
+                        <p class="text-text-secondary text-sm leading-relaxed">
+                            La réception est ouverte tous les jours de 7h à 12h et de 16h à 20h.
+                            Nous pourrons vous conseiller et vous aiguiller !
+                        </p>
+                    </div>
+
+                    <div class="space-y-2 pt-4 md:pl-4 md:pt-0">
+                        <h3 class="text-main font-semibold">Demandes particulières</h3>
+                        <p class="text-text-secondary text-sm leading-relaxed">
+                            Un besoin spécifique, une attention particulière, ou une demande
+                            liée à votre séjour ? N’hésitez pas à nous en parler,
+                            nous ferons notre possible pour y répondre.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="grid grid-cols-1 gap-6 md:gap-10 px-5 py-8 md:px-8 md:py-10 bg-main rounded-md my-8 md:my-12 text-center text-default">
+                <h2 class="font-semibold text-xl md:text-4xl">Les autres petits plus</h2>
+                <ul class="mx-auto max-w-2xl space-y-3 text-sm leading-relaxed">
+                    <li>Lit bébé.</li>
+                    <li>Connexion Wi-Fi fibre dans tout notre hôtel avec parking.</li>
+                    <li>Animaux acceptés pour 6 € par nuit et par animal.</li>
+                    <li>Et bien d’autres petites attentions qui feront toute la différence.</li>
+                </ul>
+                <a href="{{ path('app_rooms') }}" title="Accéder aux chambres" class="justify-self-center rounded-md px-3 py-2 underline underline-offset-4 hover:text-bg transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-default">Découvrir les chambres</a>
+            </section>
+        </div>
+    </main>
+{% endblock %}

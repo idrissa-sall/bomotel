@@ -24,6 +24,8 @@ export default class extends Controller {
                 carousel: "carrousel",
                 slide: "image",
                 select: "Choisir une image à afficher",
+                play: "Reprendre le défilement",
+                pause: "Mettre en pause le défilement",
             },
         });
 

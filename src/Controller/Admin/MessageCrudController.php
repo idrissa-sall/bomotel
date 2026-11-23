@@ -16,6 +16,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Field\IdField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextField;
 use EasyCorp\Bundle\EasyAdminBundle\Config\KeyValueStore;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
+use EasyCorp\Bundle\EasyAdminBundle\Field\EmailField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextareaField;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -55,7 +56,7 @@ class MessageCrudController extends AbstractCrudController
                 ->hideOnForm(),
             TextField::new('name', 'Prénom et Nom')
                 ->hideOnForm(),
-            TextField::new('email', 'Adresse e-mail')
+            EmailField::new('email', 'Adresse e-mail')
                 ->hideOnForm(),
             TextField::new('subject', 'Sujet')
                 ->hideOnForm(),
