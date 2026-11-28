@@ -132,7 +132,7 @@ class UserCrudController extends AbstractCrudController
                                 minMessage: 'Le mot de passe doit contenir au moins {{ limit }} caractères.'
                             ),
                             new Assert\PasswordStrength(
-                                minScore: Assert\PasswordStrength::STRENGTH_STRONG,
+                                minScore: Assert\PasswordStrength::STRENGTH_WEAK,
                                 message: 'Ce mot de passe est trop faible. Utilisez une phrase de passe plus longue et moins prévisible.'
                             ),
                         ]

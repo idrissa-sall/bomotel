@@ -28,7 +28,7 @@
         </section>
 
         <section class="grid items-center gap-6 border-b-2 border-main py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="breakfast-title">
-            <div class="space-y-4">
+            <div class="col-span-1 space-y-4">
                 <p class="text-sm font-semibold uppercase tracking-wide text-main">Petit-déjeuner</p>
                 <h2 id="breakfast-title" class="text-2xl font-semibold text-text md:text-4xl">Le buffet sucré-salé</h2>
                 <p class="font-semibold text-main">De 7h à 9h30 · 11,50 €</p>
@@ -36,22 +36,19 @@
                 <p class="leading-relaxed text-text-secondary">Pour 11,50 €, venez découvrir à volonté des spécialités locales (confiture, fromage, charcuteries, miels…), mais également des gâteaux maison (cake au citron, gâteau au chocolat…), des viennoiseries cuites sur place ainsi que notre pain ! Et bien d’autres encore. À vos papilles !</p>
                 <p class="border-l-2 border-main pl-4 leading-relaxed text-text-secondary"><strong class="font-semibold text-text">Sur réservation</strong> le soir à l’arrivée, pour répondre à toutes vos envies plus facilement.</p>
             </div>
-            {# Remplacer cet emplacement par les photos du buffet. #}
-            <div class="flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-md border border-main/25 bg-main/5 p-6 text-center text-main">
-                <i class="bi bi-cup-hot text-5xl" aria-hidden="true"></i>
-                <p class="font-semibold">Le buffet en images</p>
-                <p class="text-sm text-text-secondary">Photos à venir</p>
+            <div class="col-span-1"> 
+                <video controls preload="metadata" class="aspect-video w-full rounded-md object-cover">
+                    <source src="{{ asset('videos/dej-vid.mp4') }}" type="video/mp4">
+                    Votre navigateur ne prends pas en charge la lecture de cette vidéo.
+                </video>
             </div>
         </section>
 
         <section class="grid items-center gap-6 py-8 md:grid-cols-2 md:gap-10 md:py-12" aria-labelledby="dinner-title">
-            {# Remplacer cet emplacement par les photos des plats. #}
-            <div class="order-2 flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-md border border-main/25 bg-main/5 p-6 text-center text-main md:order-1">
-                <i class="bi bi-fork-knife text-5xl" aria-hidden="true"></i>
-                <p class="font-semibold">Le dîner en images</p>
-                <p class="text-sm text-text-secondary">Photos à venir</p>
+            <div class="col-span-1">
+                <img src="{{ asset('images/carte-vins.jpeg') }}" alt="Carte des vins" class="aspect-video md:aspect-square rounded-md object-cover">
             </div>
-            <div class="order-1 space-y-4 md:order-2">
+            <div class="col-span-1 space-y-4 md:order-2">
                 <p class="text-sm font-semibold uppercase tracking-wide text-main">Dîner soirée-étape</p>
                 <h2 id="dinner-title" class="text-2xl font-semibold text-text md:text-4xl">Le dîner au Bomotel</h2>
                 <p class="font-semibold text-main">À partir de 19h · 20 €</p>
@@ -63,7 +60,7 @@
         <section data-controller="package-modal" class="mb-8 rounded-md bg-main px-5 py-8 text-center text-bg md:mb-12 md:px-8 md:py-10" aria-labelledby="package-title">
             <p class="mb-2 text-sm font-semibold uppercase tracking-wide">Votre soirée-étape</p>
             <h2 id="package-title" class="text-2xl font-semibold md:text-3xl">Dîner, nuit et petit-déjeuner</h2>
-            <p class="mt-3 text-xl font-bold">95,99 € par personne</p>
+            <p class="mt-3 text-xl font-bold">95,99 € par personne, <span class="italic text-sm text-text">inclus taxe de séjour de 0,99 €</span></p>
             <button type="button" data-action="package-modal#open" aria-haspopup="dialog" class="mt-5 rounded-md bg-bg px-5 py-3 font-bold text-main transition-colors hover:bg-default focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-default">Découvrir le forfait</button>
 
             <dialog data-package-modal-target="dialog" aria-labelledby="package-dialog-title" class="fixed inset-0 m-auto max-h-[90dvh] w-[92vw] max-w-lg overflow-auto rounded-xl bg-bg p-6 text-left text-text shadow-xl backdrop:bg-black/70 md:p-8">
@@ -72,7 +69,7 @@
                 </div>
                 <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-main">Le forfait Bomotel</p>
                 <h2 id="package-dialog-title" class="text-2xl font-bold">Dîner, nuit et petit-déjeuner</h2>
-                <p class="my-5 text-3xl font-bold text-main">95,99 € <span class="text-base font-normal text-text-secondary">par personne</span></p>
+                <p class="my-5 text-3xl font-bold text-main">95,99 € <span class="text-base font-normal text-text-secondary">par personne,</span> <span class="italic text-sm text-text">inclus taxe de séjour de 0,99 €</span></p>
                 <ul class="list-disc space-y-2 pl-5 text-text-secondary marker:text-main">
                     <li>Le dîner</li>
                     <li>La nuit</li>
