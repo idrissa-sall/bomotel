@@ -13,9 +13,9 @@
         {% block metatags %}
             <meta name="description" content="{% block description %}Découvrez l’Hôtel Bomotel à Montluçon, ses chambres, ses services et ses informations pratiques pour préparer votre séjour.{% endblock %}">
         {% endblock %}
-        {% set canonicalUrl = app.request.attributes.get('_route')
-            ? url(app.request.attributes.get('_route'), app.request.attributes.get('_route_params', {}))
-            : app.request.schemeAndHttpHost ~ app.request.baseUrl ~ app.request.pathInfo %}
+        {% set canonicalUrl = site_url|trim('/') ~ (app.request.attributes.get('_route')
+            ? path(app.request.attributes.get('_route'), app.request.attributes.get('_route_params', {}))
+            : app.request.baseUrl ~ app.request.pathInfo) %}
         {% block canonical %}
             <link rel="canonical" href="{{ canonicalUrl }}">
         {% endblock %}
@@ -26,7 +26,7 @@
             <meta property="og:title" content="{{ block('title')|striptags|trim }}">
             <meta property="og:description" content="{{ block('description')|striptags|trim }}">
             <meta property="og:url" content="{% block social_url %}{{ canonicalUrl }}{% endblock %}">
-            <meta property="og:image" content="{% block social_image %}{{ absolute_url(asset('images/home-1.jpeg')) }}{% endblock %}">
+            <meta property="og:image" content="{% block social_image %}{{ site_url|trim('/') ~ asset('images/home-1.jpeg') }}{% endblock %}">
             <meta property="og:image:alt" content="{% block social_image_alt %}L’Hôtel Bomotel à Montluçon{% endblock %}">
         {% endblock %}
         {% block structured_data %}
@@ -46,7 +46,7 @@
             <script src="https://cdn.jsdelivr.net/npm/frankenphp-hot-reload/+esm" type="module"></script>
         {% endif %}
     </head>
-    <body>
+    <body class="site-shell">
         {% include('./includes/navbar.html.twig') %}
         {% block body %}{% endblock %}
         {% include('./includes/footer.html.twig') %}

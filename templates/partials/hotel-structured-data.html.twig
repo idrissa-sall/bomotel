@@ -1,10 +1,10 @@
 {% set hotel = {
     '@context': 'https://schema.org',
     '@type': 'Hotel',
-    '@id': url('app_home') ~ '#hotel',
+    '@id': site_url|trim('/') ~ path('app_home') ~ '#hotel',
     name: 'Hôtel Bomotel',
-    url: url('app_home'),
-    image: absolute_url(asset('images/home-1.jpeg')),
+    url: site_url|trim('/') ~ path('app_home'),
+    image: site_url|trim('/') ~ asset('images/home-1.jpeg'),
     telephone: '+33470057622',
     address: {
         '@type': 'PostalAddress',

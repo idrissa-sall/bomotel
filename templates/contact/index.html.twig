@@ -11,13 +11,13 @@
 
 {% block body %}
     <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <section class="py-5 md:py-10 flex flex-col gap-4 items-start">
+        <section class="py-10 md:py-16 flex flex-col gap-4 items-start">
             <p class="text-md md:text-lg text-main font-semibold">
                 CONTACT & ACCÈS
             </p>
             <h1 class="text-2xl md:text-5xl font-bold max-w-2xl text-text">Pour toute demande d'information</h1>
         </section>
-        <section class="border-y-2 border-main grid md:grid-cols-3 grid-cols-2">
+        <section class="border-y border-main/15 grid md:grid-cols-3 grid-cols-2">
             <div class="col-span-1 border-r border-text-secondary p-5">
                 <p class="text-main text-sm md:mb-3">ADRESSE</p>
                 <address class="text-text-secondary font-semibold">
@@ -43,7 +43,7 @@
                 <p class="text-text-secondary font-semibold">Parking privé gratuit sous vidéo-surveillance</p>
             </div>
         </section>
-        <section class="grid grid-cols-1 md:grid-cols-2 py-5 md:py-10 gap-4 md:gap-8">
+        <section class="grid grid-cols-1 md:grid-cols-2 py-10 md:py-16 gap-4 md:gap-8">
             <div class="col-span-1 space-y-3 md:space-y-5">
                 <h1 class="font-bold text-text text-xl md:text-3xl">
                     Écrivez-nous
@@ -53,7 +53,7 @@
                 </p>
 
                 {% for message in app.flashes('success') %}
-                    <div class="bg-green-100 text-green-800 p-4 rounded-md">
+                    <div class="bg-green-100 text-green-800 p-4 rounded-xl">
                         {{ message }}
                     </div>
                 {% endfor %}
@@ -90,7 +90,9 @@
                 {{ form_end(form) }}
             </div>
             <div class="col-span-1 flex items-center justify-center">
-                <img src="{{ asset('images/ext-2.jpeg') }}" alt="Extérieur Bomotel Montluçon" class="w-full aspect-video md:aspect-4/3 object-cover rounded-md">
+                <div class="photo-frame overflow-hidden rounded-xl">
+                    <img src="{{ asset('images/ext-2.jpeg') }}" alt="Extérieur Bomotel Montluçon" class="w-full aspect-video md:aspect-4/3 object-cover rounded-xl">
+                </div>
             </div>
         </section>
     </main>

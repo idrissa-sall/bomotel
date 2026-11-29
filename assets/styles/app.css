@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+    --font-display: Georgia, "Times New Roman", serif;
     --color-main: #8b2734;
     --color-accent: #6f1b26;
     --color-default: #ffffff;
@@ -11,6 +12,54 @@
 
 body {
     background-color: var(--color-bg);
+}
+
+@layer base {
+    .site-shell {
+        color: var(--color-text);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .site-shell :where(h1, h2, h3) {
+        font-family: var(--font-display);
+        text-wrap: balance;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+    }
+
+    .site-shell :where(main p, main li) {
+        line-height: 1.75;
+    }
+
+    .site-shell main :where(img, video) {
+        display: block;
+    }
+
+    .site-shell ::selection {
+        background-color: var(--color-main);
+        color: var(--color-default);
+    }
+}
+
+.site-shell .site-button {
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .photo-frame > img {
+        transition: transform 350ms ease;
+    }
+
+    .photo-frame:is(:hover, :focus-visible) > img {
+        transform: scale(1.035);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-shell .site-button,
+    .site-shell .splide__pagination__page {
+        transition: none;
+    }
 }
 
 /* carousel */

@@ -10,7 +10,7 @@
 
 {% block body %}
     <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <section class="py-5 md:py-10 flex flex-col gap-4 items-start">
+        <section class="py-10 md:py-16 flex flex-col gap-4 items-start">
             <p class="text-md md:text-lg text-main font-semibold">
                 LES CHAMBRES
             </p>
@@ -22,21 +22,23 @@
         </section>
         {% for roomCategory in roomCategories %}
             {% set isFirstCategory = loop.first %}
-            <section class="border-t-2 border-main py-5 md:py-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <section class="border-t border-main/15 py-10 md:py-16 grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="col-span-1">
                     <div class="splide w-full" aria-label="Photos des chambres {{ roomCategory.label.value }}" data-controller="carousel">
                         <div class="splide__track">
                             <ul class="splide__list">
                                 {% for img in roomCategory.roomPictures %}
                                     <li class="splide__slide">
-                                        <img
-                                            src="{{ asset('uploads/room-categories/' ~ img.filename) }}"
-                                            alt="{{ img.alt }}"
-                                            loading="{{ isFirstCategory and loop.first ? 'eager' : 'lazy' }}"
-                                            decoding="async"
-                                            {% if isFirstCategory and loop.first %}fetchpriority="high"{% endif %}
-                                            class="w-full aspect-video md:aspect-square object-cover rounded-md"
-                                        >
+                                        <div class="photo-frame overflow-hidden rounded-xl">
+                                            <img
+                                                src="{{ asset('uploads/room-categories/' ~ img.filename) }}"
+                                                alt="{{ img.alt }}"
+                                                loading="{{ isFirstCategory and loop.first ? 'eager' : 'lazy' }}"
+                                                decoding="async"
+                                                {% if isFirstCategory and loop.first %}fetchpriority="high"{% endif %}
+                                                class="w-full aspect-video md:aspect-square object-cover rounded-xl"
+                                            >
+                                        </div>
                                     </li>
                                 {% endfor %}
                             </ul>
