@@ -4,7 +4,7 @@
     data-controller="navbar"
     data-action="keydown.esc@window->navbar#close pointerdown@window->navbar#closeOutside focusout->navbar#onFocusOut"
 >
-    <div class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-x-2 gap-y-5 px-4 py-4 sm:gap-x-4 sm:px-6 lg:px-8">
+    <div class="flex w-full flex-wrap items-center justify-between gap-x-2 gap-y-5 px-4 py-4 sm:gap-x-4 sm:px-6 lg:px-8">
         <a href="{{ path('app_home') }}" class="text-xl font-bold md:text-3xl">
             <img src="{{ asset('images/logos/logo_white.png') }}" alt="Logo Bomotel" class="w-auto h-9 sm:h-12">
         </a>
@@ -15,7 +15,10 @@
                 with {
                     href: 'https://www.contact-hotel.com/hotel-france/6897/hotel-bomotel-montlucon/',
                     title: 'Réservation contact hôtel',
+                    img: '<img src="' ~ asset('images/logos/logo_contact_hotel.png') ~ '" alt="Contact Hôtel" width="91" height="70" class="booking-logo" />',
                     label: 'Réserver',
+                    labelClass: 'whitespace-nowrap text-sm sm:text-base',
+                    paddingClass: 'px-3 py-2.5 sm:px-4',
                 } only
             %}
             <button

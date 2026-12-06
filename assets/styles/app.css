@@ -45,6 +45,21 @@ body {
     transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
 }
 
+/* Taille explicite du logo injecté dans le bouton de réservation. */
+.site-shell .booking-logo {
+    display: block;
+    flex-shrink: 0;
+    width: auto;
+    height: 24px;
+    object-fit: contain;
+}
+
+@media (min-width: 40rem) {
+    .site-shell .booking-logo {
+        height: 28px;
+    }
+}
+
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
     .photo-frame > img {
         transition: transform 350ms ease;

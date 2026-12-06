@@ -35,6 +35,12 @@ DirectoryIndex index.php
 
     RewriteEngine On
 
+    # Redirection vers HTTPS et le domaine sans www.
+    RewriteCond %{HTTP_HOST} ^(?:www\.)?bomotel\.com$ [NC]
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP_HOST} ^www\.bomotel\.com$ [NC]
+    RewriteRule ^ https://bomotel.com%{REQUEST_URI} [R=301,L]
+
     # Determine the RewriteBase automatically and set it as environment variable.
     # If you are using Apache aliases to do mass virtual hosting or installed the
     # project in a subdirectory, the base path will be prepended to allow proper
@@ -76,8 +82,3 @@ DirectoryIndex index.php
 RedirectMatch 307 ^/$ /index.php/ # RedirectTemp cannot be used instead
 </IfModule>
 </IfModule>
-
-# force https
-
-RewriteCond %{HTTPS} !=on
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=302,L]
